@@ -2,7 +2,7 @@
 
 This repository contains demonstration code from the Cisco Live session BRKOPS-2357, titled "From NetDevOps to AI-Assisted Operations: Automating Networks with a Source of Truth," The demo illustrates modern techniques in network infrastructure management, showcasing how technologies like NetBox, Cisco Catalyst Center, and automation platforms can streamline network operations from configuration management to testing and verification.
 
-For those who missed the session, you can watch the recording in the [Cisco Live On-Demand Library](https://www.ciscolive.com/on-demand/on-demand-library.html?zid=pp&search=brkops-2357#/s) (coming soon).
+For those who missed the session, you can watch the recording in the [Cisco Live On-Demand Library](https://www.ciscolive.com/on-demand/on-demand-library.html?zid=pp&search=brkops-2357#/s).
 
 ## Repository Components
 
